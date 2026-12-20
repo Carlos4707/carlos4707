@@ -28,7 +28,7 @@ Ces deux derniers projets sont développés dans le cadre de **Berniwegi Technol
 ## Contact
 
 - **Email** : charleslebon4707@gmail.com
-- **WhatsApp** : +257 76 27 51 15
+- **WhatsApp** : +257 76 27 87 51
 - **GitHub** : [@Carlos4707](https://github.com/Carlos4707)
 
 Ouvert aux collaborations, aux projets Python et aux échanges autour du backend et des logiciels desktop.
