@@ -1,10 +1,10 @@
-# 👋 Carlos4707
+# Carlos4707
 
 Développeur backend **Python / FastAPI** et créateur de **logiciels desktop en Python** (`customtkinter`, `PySide6`). Étudiant en terminale de baccalauréat à l'Université Lumière de Bujumbura (faculté d'informatique de gestion), je construis des produits réels — notamment pour **Berniwegi Technology** et le projet **TONDE**.
 
 Je m'intéresse aux API fiables, aux bases de données multi-tenant, à la sécurité des applications et aux outils qui rendent le travail plus simple aux utilisateurs francophones.
 
-## 🛠️ Compétences
+## Competences
 
 | Domaine | Stack utilisée |
 |---|---|
@@ -15,7 +15,7 @@ Je m'intéresse aux API fiables, aux bases de données multi-tenant, à la sécu
 
 > Je liste uniquement les technologies que j'ai réellement utilisées dans les projets ci-dessous.
 
-## 🚀 Projets en vedette
+## Projets en vedette
 
 | Projet | Ce que ça fait | Lien |
 |---|---|---|
@@ -25,7 +25,7 @@ Je m'intéresse aux API fiables, aux bases de données multi-tenant, à la sécu
 
 Ces deux derniers projets sont développés dans le cadre de **Berniwegi Technology**.
 
-## 📫 Contact
+## Contact
 
 - **Email** : charleslebon4707@gmail.com
 - **WhatsApp** : +257 76 27 51 15
