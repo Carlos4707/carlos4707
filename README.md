@@ -23,14 +23,13 @@ Je m'intéresse aux API fiables, aux bases de données multi-tenant, à la sécu
 | **Berni-Wash Car Manager** | SaaS de gestion pour centres de lavage automobile : employés, machines, clients et suivi, avec une base PostgreSQL multi-tenant et une authentification JWT sécurisée. | [Code](https://github.com/Carlos4707/berni-wash-car-manager) |
 | **G-Line Media Downloader** | Logiciel de bureau Windows/Linux pour télécharger des vidéos MP4 et convertir des musiques en MP3 à partir d'une simple URL. | [Code](https://github.com/Carlos4707/gline-media-downloader) |
 
-Le site portfolio de **Berniwegi Technology** est aussi [disponible ici](https://github.com/Carlos4707/Berniwegi-Technology).
+Ces deux derniers projets sont développés dans le cadre de **Berniwegi Technology**.
 
 ## 📫 Contact
 
 - **Email** : charleslebon4707@gmail.com
 - **WhatsApp** : +257 76 27 51 15
 - **GitHub** : [@Carlos4707](https://github.com/Carlos4707)
-- **Berniwegi Technology** : [dépôt du site](https://github.com/Carlos4707/Berniwegi-Technology)
 
 Ouvert aux collaborations, aux projets Python et aux échanges autour du backend et des logiciels desktop.
 
