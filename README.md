@@ -30,7 +30,6 @@ Je m'interesse aux API fiables, aux bases de donnees multi-tenant, a la securite
 | **TONDE — backend** | Moteur de gestion de files d'attente pour banques, hopitaux et administrations : tickets, files temps reel, estimation d'attente, multi-tenant et journaux d'audit. API FastAPI + PostgreSQL. | [Code](https://github.com/tonde-sys/tonde-backend) |
 | **Pharmacie SaaS** | Logiciel SaaS de gestion pour pharmacie, avec une interface visiteur et une interface pharmacie. Projet developpe en collaboration avec [J0nathansam](https://github.com/J0nathansam). | [Code](https://github.com/J0nathansam/Pharmacie_SaaS) |
 
-TONDE est developpe dans le cadre de **Berniwegi Technology**, ou je contribue comme developpeur.
 
 ## Contact
 
