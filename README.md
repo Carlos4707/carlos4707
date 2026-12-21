@@ -1,4 +1,4 @@
-# Carlos4707
+# Charles BERNIWEGI (Carlos4707)
 
 Developpeur backend **Python / FastAPI** et createur de **logiciels desktop en Python** (`customtkinter`, `PySide6`). Etudiant en terminale de baccalaureat a l'Universite Lumiere de Bujumbura (faculte d'informatique de gestion), je construis des produits reels, seul ou en collaboration.
 
